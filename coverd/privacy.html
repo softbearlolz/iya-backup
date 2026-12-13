@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隱私權政策｜coverd-rclone</title>
+<style>
+body { margin: auto; max-width: 40rem; padding: 6vh 1.4rem; font: 1.05rem/1.85 system-ui, sans-serif; color: #192e39; background: #fafcfb }
+main { border-top: .3rem solid #087567 }
+h1 { line-height: 1.35; font-size: 2rem }
+h2 { font-size: 1.2rem; margin: 1.6em 0 0 }
+p { margin: .5em 0 1em }
+a { color: #00695b; text-underline-offset: .22em }
+</style>
+</head>
+<body>
+<main>
+<p><a href="./">coverd-rclone</a></p>
+<h1>隱私權政策</h1>
+<h2>存取及用途</h2>
+<p>coverd-rclone 使用 Google Drive API 的 <code>drive.file</code> 權限，存取本工具建立或使用者明確授權的檔案與資料夾。工具使用檔名、識別碼、大小和校驗資訊來定位檔案、上傳封面與索引，以及檢查備份結果。</p>
+<h2>儲存與保護</h2>
+<p>rclone 在執行環境中保存 OAuth 憑證，透過檔案權限限制存取，並以 HTTPS 與 Google 通訊。備份紀錄會保留在本機資料庫，封存檔存放在使用者的 Google 雲端硬碟。</p>
+<h2>資料分享</h2>
+<p>工具只為完成備份與 Google 傳輸所需資料，不出售 Google 使用者資料，也不將資料用於廣告或訓練模型。Google API 資料的使用與傳輸遵循 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 服務使用者資料政策</a>，包括有限使用規定。</p>
+<h2>撤銷與刪除</h2>
+<p>使用者可以在 <a href="https://myaccount.google.com/connections">Google 帳戶連結管理</a>撤銷授權。撤銷後，既有備份仍會保留。要清除資料，請刪除雲端硬碟中的備份、執行環境的 rclone 連線設定及本機備份紀錄。</p>
+</main>
+</body>
+</html>
